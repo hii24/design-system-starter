@@ -168,3 +168,9 @@ MIT
 ## 👋 Author
 
 Built by [@hii24](https://github.com/hii24) · Frontend Engineer · 5+ years building component libraries
+
+## v1.2 changelog
+- 🆕 Per-component imports for tree-shaking (`import { Button } from 'design-system-starter/Button'`)
+- 🤖 Added `data-component` attribute on every component for AI-driven UI testing (works with mcp-react-devtools)
+- 🐛 Fixed FOUC on dark-mode load by inlining theme detection script
+
